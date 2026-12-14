@@ -39,12 +39,15 @@ CCTV4欧洲,http://mg.cttv.vip/608807419
 CCTV4美洲,http://mg.cttv.vip/608807416
 CCTV5,http://107.150.60.122/live/cctv5hd.m3u8
 CCTV5,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+CCTV5,http://198.204.228.26/live/cctv5hd.m3u8
 CCTV5,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5
 CCTV5,http://mg.cttv.vip/641886683
 CCTV5+,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+CCTV5+,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5+,http://120.76.248.139/live/bfgd/4200000246.m3u8
 CCTV5+,http://107.150.60.122/live/cctv5p.m3u8
 CCTV5+,http://198.204.228.26/live/cctv5p.m3u8
+CCTV5+,http://173.208.212.130:8181/1080p/cctv5p.m3u8
 CCTV5+,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5p
 CCTV5+,http://mg.cttv.vip/641886773
 CCTV6,http://69.30.245.50/live/cctv6.m3u8
@@ -73,12 +76,12 @@ CCTV8,http://198.204.228.26/live/cctv8hd.m3u8
 CCTV8,http://173.208.212.130:8181/720p/cctv8.m3u8
 CCTV8,http://173.208.212.130:8181/1080p/cctv8.m3u8
 CCTV8,http://mg.cttv.vip/624878356
-CCTV8,http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 CCTV9,http://107.150.60.122/live/cctv9hd.m3u8
 CCTV9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV9,http://192.151.150.154/live/cctv9hd.m3u8
 CCTV9,http://198.204.228.26/live/cctv9hd.m3u8
+CCTV9,http://173.208.212.130:8181/720p/cctv9.m3u8
 CCTV9,http://mg.cttv.vip/673168140
 CCTV10,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 CCTV10,http://74.91.26.218:82/live/cctv10hd.m3u8
@@ -103,9 +106,7 @@ CCTV12,http://107.150.60.122/live/cctv12hd.m3u8
 CCTV12,http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
 CCTV12,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV12,http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-CCTV12,http://198.204.228.26/live/cctv12hd.m3u8
 CCTV12,http://mg.cttv.vip/673168185
-CCTV12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 CCTV13,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
 CCTV13,http://74.91.26.218:82/live/cctv13hd.m3u8
@@ -133,7 +134,6 @@ CCTV15,http://107.150.60.122/live/cctv15hd.m3u8
 CCTV15,http://173.208.212.130:8181/720p/cctv15.m3u8
 CCTV15,http://173.208.212.130:8181/1080p/cctv15.m3u8
 CCTV15,http://mg.cttv.vip/673168223
-CCTV15,http://120.76.248.139/live/bfgd/4200000133.m3u8
 CCTV16,http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 CCTV16,http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 CCTV16,http://107.150.60.122/live/cctv16hd.m3u8
@@ -149,7 +149,6 @@ CCTV17,http://107.150.60.122/live/cctv17hd.m3u8
 CCTV17,http://192.151.150.154/live/cctv17hd.m3u8
 CCTV17,http://173.208.212.130:8181/1080p/cctv17.m3u8
 CCTV17,http://mg.cttv.vip/673168256
-CCTV17,http://120.76.248.139/live/bfgd/4200000204.m3u8
 CCTV4K超高清,http://107.150.60.122/live/cctv4k.m3u8
 CCTV4K超高清,http://192.151.150.154/live/cctv4k.m3u8
 CCTV4K超高清,http://198.204.228.26/live/cctv4k.m3u8
@@ -235,14 +234,11 @@ CCTV8K超高清,http://198.204.228.26/live/cctv8k.m3u8
 河北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 河北卫视,http://120.76.248.139/live/bfgd/4200000108.m3u8
 河北卫视,http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
-河北卫视,http://107.150.60.122/live/hewshd.m3u8
 河北卫视,http://198.204.228.26/live/hewshd.m3u8
-黑龙江卫视,http://107.150.60.122/live/hljwshd.m3u8
 黑龙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
 黑龙江卫视,http://198.204.228.26/live/hljwshd.m3u8
 黑龙江卫视,http://120.76.248.139/live/bfgd/4200000095.m3u8
 黑龙江卫视,http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
-河南卫视,http://107.150.60.122/live/hawshd.m3u8
 河南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
 河南卫视,http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 河南卫视,http://198.204.228.26/live/hawshd.m3u8
@@ -301,7 +297,6 @@ CCTV8K超高清,http://198.204.228.26/live/cctv8k.m3u8
 宁夏卫视,http://107.150.60.122/live/nxws.m3u8
 宁夏卫视,http://198.204.228.26/live/nxws.m3u8
 宁夏卫视,http://192.151.150.154/live/nxws.m3u8
-农林卫视,http://120.76.248.139/live/bfgd/4200000122.m3u8
 青海卫视,http://107.150.60.122/live/qhws.m3u8
 青海卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 青海卫视,http://120.76.248.139/live/bfgd/4200000111.m3u8
@@ -360,7 +355,6 @@ CCTV8K超高清,http://198.204.228.26/live/cctv8k.m3u8
 新疆卫视,http://198.204.228.26/live/xjws.m3u8
 新疆卫视,http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
 新疆卫视,http://192.151.150.154/live/xjws.m3u8
-新疆卫视,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 西藏卫视,https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 西藏卫视,http://107.150.60.122/live/xzws.m3u8
 西藏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
@@ -368,6 +362,7 @@ CCTV8K超高清,http://198.204.228.26/live/cctv8k.m3u8
 西藏卫视,http://120.76.248.139/live/bfgd/4200000121.m3u8
 延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
+延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 云南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 云南卫视,http://192.151.150.154/live/ynwshd.m3u8
 云南卫视,http://107.150.60.122/live/ynwshd.m3u8
@@ -375,10 +370,9 @@ CCTV8K超高清,http://198.204.228.26/live/cctv8k.m3u8
 浙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
 浙江卫视,http://107.150.60.122/live/zjwshd.m3u8
 浙江卫视,http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 浙江卫视,http://198.204.228.26/live/zjwshd.m3u8
 浙江卫视,http://173.208.212.130:8181/720p/zjws.m3u8
 浙江卫视,https://live.264788.xyz/channel/zhejiangweishi4k?streamid=a5b6e60170ee8c69290def1c2fe00cc8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
 中国农林卫视,http://mg.cttv.vip/956904896
